@@ -784,7 +784,7 @@ window.OPPORTUNITIES = [
 
 window.WORKBENCH_META = {
   "verifiedDate": "2026-12-04",
-  "lastSync": "2026-12-04 07:41",
+  "lastSync": "2026-12-04 20:53",
   "sources": [
     {
       "bank": "中国工商银行贵州省分行",
@@ -793,7 +793,7 @@ window.WORKBENCH_META = {
       "page": "校招公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": []
     },
     {
@@ -813,7 +813,7 @@ window.WORKBENCH_META = {
       "page": "招聘公告",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": [
         {
           "title": "关联交易公告",
@@ -896,7 +896,7 @@ window.WORKBENCH_META = {
       "page": "招聘公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": []
     },
     {
@@ -916,7 +916,7 @@ window.WORKBENCH_META = {
       "page": "校园招聘公告",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": [
         {
           "title": "文化活动公告",
@@ -943,7 +943,7 @@ window.WORKBENCH_META = {
       "page": "通知公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": []
     },
     {
@@ -953,7 +953,7 @@ window.WORKBENCH_META = {
       "page": "人才招聘",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": [
         {
           "title": "贵州农商联合银行2026年第二批社会招聘拟录用人员名单公示",
@@ -1036,7 +1036,7 @@ window.WORKBENCH_META = {
       "page": "机构公告与岗位",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": []
     },
     {
@@ -1046,7 +1046,7 @@ window.WORKBENCH_META = {
       "page": "招聘公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": []
     },
     {
@@ -1056,7 +1056,7 @@ window.WORKBENCH_META = {
       "page": "人才招聘",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-04 07:41",
+      "fetchedAt": "2026-12-04 20:53",
       "announcements": [
         {
           "title": "个人借款合同公示",
