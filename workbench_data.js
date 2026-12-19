@@ -180,7 +180,7 @@ window.OPPORTUNITIES = [
     "defaultNote": "贵州2027校招公告9/7发布，网申截止10/7；信息科技相关岗位以岗位页面学历要求为准。",
     "source": "邮储校园招聘",
     "sourceUrl": "https://www.psbc.com/cn/gyyc/rczp/xyzp/202609/t20260907_460394.html",
-    "lastVerified": "2026-12-18"
+    "lastVerified": "2026-12-19"
   },
   {
     "id": "bgz-2027-guiyang",
@@ -783,8 +783,8 @@ window.OPPORTUNITIES = [
 ];
 
 window.WORKBENCH_META = {
-  "verifiedDate": "2026-12-18",
-  "lastSync": "2026-12-18 11:53",
+  "verifiedDate": "2026-12-19",
+  "lastSync": "2026-12-19 11:49",
   "sources": [
     {
       "bank": "中国工商银行贵州省分行",
@@ -793,7 +793,7 @@ window.WORKBENCH_META = {
       "page": "校招公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": []
     },
     {
@@ -813,7 +813,7 @@ window.WORKBENCH_META = {
       "page": "招聘公告",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": [
         {
           "title": "关联交易公告",
@@ -825,6 +825,12 @@ window.WORKBENCH_META = {
           "title": "许可证公告",
           "date": "",
           "url": "https://www.boc.cn/aboutboc/bi7/",
+          "relevant": false
+        },
+        {
+          "title": "中国银行股份有限公司2026年度拟接收境内院校应届毕业生情况公示(第二批)",
+          "date": "2026-12-18",
+          "url": "https://www.boc.cn/aboutboc/bi4/202612/t20261218_25713301.html",
           "relevant": false
         },
         {
@@ -880,12 +886,6 @@ window.WORKBENCH_META = {
           "date": "2025-09-04",
           "url": "https://www.boc.cn/aboutboc/bi4/202509/t20250904_25482785.html",
           "relevant": false
-        },
-        {
-          "title": "中国银行股份有限公司2025年度拟接收境内院校应届毕业生情况公示(第三批)",
-          "date": "2025-07-25",
-          "url": "https://www.boc.cn/aboutboc/bi4/202507/t20250725_25429728.html",
-          "relevant": false
         }
       ]
     },
@@ -896,7 +896,7 @@ window.WORKBENCH_META = {
       "page": "招聘公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": []
     },
     {
@@ -916,7 +916,7 @@ window.WORKBENCH_META = {
       "page": "校园招聘公告",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": [
         {
           "title": "文化活动公告",
@@ -943,7 +943,7 @@ window.WORKBENCH_META = {
       "page": "通知公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": []
     },
     {
@@ -953,7 +953,7 @@ window.WORKBENCH_META = {
       "page": "人才招聘",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": [
         {
           "title": "贵州农商联合银行2026年面向社会公开选拔纪检干部公告",
@@ -1036,7 +1036,7 @@ window.WORKBENCH_META = {
       "page": "机构公告与岗位",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": []
     },
     {
@@ -1046,7 +1046,7 @@ window.WORKBENCH_META = {
       "page": "招聘公告",
       "mode": "agent",
       "status": "agent",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": []
     },
     {
@@ -1056,7 +1056,7 @@ window.WORKBENCH_META = {
       "page": "人才招聘",
       "mode": "html",
       "status": "ok",
-      "fetchedAt": "2026-12-18 11:53",
+      "fetchedAt": "2026-12-19 11:49",
       "announcements": [
         {
           "title": "个人借款合同公示",
