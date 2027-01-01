@@ -1326,3 +1326,15 @@
 **发现新公告（相关）：**
 - [贵州农商联合银行] 贵州农商银行2027年寒假实习生招募公告（2026-12-30）https://www.gznxbank.com/html/xn9999999/detail/60_18798.html?timestampNoCache=2026123650959989019
 
+## 2027-01-01 13:18 官网同步
+
+- 中国工商银行贵州省分行：SPA 站点，需搜索补查（保留上次列表）
+- 中国建设银行贵州省分行：SPA 站点，需搜索补查（保留上次列表）
+- 中国银行贵州省分行：抓取 12 条公告（https://www.boc.cn/aboutboc/bi4/）
+- 中国农业银行贵州省分行：SPA 站点，需搜索补查（保留上次列表）
+- 交通银行贵州省分行：SPA 站点，需搜索补查（保留上次列表）
+- 中国邮政储蓄银行贵州省分行：抓取 1 条公告（https://www.psbc.com/cn/gyyc/rczp/xyzp/index.html）
+- 贵州银行：抓取失败：<urlopen error [Errno 101] Network is unreachable>
+- 贵阳银行：SPA 站点，需搜索补查（保留上次列表）
+- 贵州农商联合银行：抓取 12 条公告（https://www.gznxbank.com/html/xn9999999/rczp/index.html）
+
